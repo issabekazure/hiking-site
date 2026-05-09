@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Hiking – Gallery</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      /* Gallery grid layout */
+      .gallery-grid {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 16px;
+        margin-top: 24px;
+      }
+      .gallery-item {
+        flex: 1 1 340px;
+      }
+      .gallery-item img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+        border-radius: 6px;
+        display: block;
+      }
+      .gallery-item p {
+        font-size: 11px;
+        color: #777;
+        font-style: italic;
+        margin-top: 6px;
+      }
+    </style>
+  </head>
+  <body>
+
+    <!-- Navigation Bar -->
+    <header>
+      <a class="site-title" href="index.html">🥾 HIKING</a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="trails.html">Trails</a>
+        <a href="gear.html">Gear</a>
+        <a href="tips.html">Tips</a>
+        <a href="gallery.html">Gallery</a>
+      </nav>
+    </header>
+
+    <!-- Hero Image -->
+    <img class="hero" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/24701-nature-natural-beauty.jpg/1280px-24701-nature-natural-beauty.jpg" alt="Mountain landscape" />
+
+    <!-- Main Content -->
+    <main>
+
+      <h1>Inspiring Views from the Trail</h1>
+
+      <p>
+        One of the greatest rewards of hiking is the scenery you encounter along the way. From misty mountain peaks to quiet forest paths, every trail offers something beautiful. Here are some inspiring views that remind us why we hike.
+      </p>
+
+      <!-- Gallery Grid -->
+      <div class="gallery-grid">
+
+        <div class="gallery-item">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/24701-nature-natural-beauty.jpg/1280px-24701-nature-natural-beauty.jpg" alt="Mountain landscape" />
+          <p>Mountain landscape at sunrise. Public Domain via Wikimedia Commons.</p>
+        </div>
+
+        <div class="gallery-item">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/The_Earth_seen_from_Apollo_17.jpg/1280px-The_Earth_seen_from_Apollo_17.jpg" alt="Forest trail view" />
+          <p>A peaceful forest trail. Public Domain via Wikimedia Commons.</p>
+        </div>
+
+        <div class="gallery-item">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/24701-nature-natural-beauty.jpg/1280px-24701-nature-natural-beauty.jpg" alt="Valley view from summit" />
+          <p>Valley view from a mountain summit. Public Domain via Wikimedia Commons.</p>
+        </div>
+
+        <div class="gallery-item">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/The_Earth_seen_from_Apollo_17.jpg/1280px-The_Earth_seen_from_Apollo_17.jpg" alt="Waterfall on hiking trail" />
+          <p>A waterfall along a hiking trail. Public Domain via Wikimedia Commons.</p>
+        </div>
+
+      </div>
+
+      <p style="margin-top: 30px;">
+        <a href="tips.html">← Back to Tips</a> &nbsp;|&nbsp;
+        <a href="index.html">Back to Home →</a>
+      </p>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <p>MMP 100 – Web Development Assignment | <a href="index.html">Back to Home</a></p>
+    </footer>
+
+  </body>
+</html>
